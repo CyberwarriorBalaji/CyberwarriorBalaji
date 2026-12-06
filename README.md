@@ -43,29 +43,24 @@
 
 <br/>
 
-<!-- BENTO TELEMETRY DASHBOARD -->
+<!-- RELIABLE TELEMETRY DASHBOARD -->
 <h3 align="center"><code>📊 // LIVE_TELEMETRY_&_METRICS</code></h3>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CyberwarriorBalaji&show_icons=true&bg_color=0d1117&border_color=1f2937&title_color=00f7ff&icon_color=00ff41&text_color=e5e7eb&ring_color=00f7ff" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CyberwarriorBalaji&background=0d1117&border_color=1f2937&stroke=1f2937&ring=00f7ff&fire=00ff41&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00f7ff&sideLabels=9ca3af&dates=6b7280" height="170" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CyberwarriorBalaji&background=0d1117&border=1f2937&stroke=1f2937&ring=00f7ff&fire=00ff41&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00f7ff&sideLabels=9ca3af&dates=6b7280" height="175" alt="GitHub Streak" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=CyberwarriorBalaji&show_icons=true&bg_color=0d1117&border_color=1f2937&title_color=00f7ff&icon_color=00ff41&text_color=e5e7eb" height="175" alt="GitHub Stats" />
 </div>
 
 <br/>
 
-<!-- GITHUB TROPHIES -->
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=CyberwarriorBalaji&theme=radical&no-frame=true&no-bg=true&margin-w=12&column=6" width="92%" alt="GitHub Trophies" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=CyberwarriorBalaji&layout=compact&bg_color=0d1117&border_color=1f2937&title_color=00f7ff&text_color=e5e7eb" height="155" alt="Top Languages" />
 </div>
 
 <br/>
 
-<!-- NEON ACTIVITY WAVE GRAPH -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CyberwarriorBalaji&bg_color=0d1117&color=00f7ff&line=00f7ff&point=00ff41&area=true&area_color=00f7ff&hide_border=true&custom_title=CONTRIBUTION%20PULSE" width="96%" alt="Contribution Pulse" />
-</div>
-
-<!-- CONTRIBUTION SNAKE -->
+<!-- CONTRIBUTION SNAKE (WORKING!) -->
+<h3 align="center"><code>🐍 // NEURAL_GRID_ACTIVITY</code></h3>
 <div align="center">
   <img src="https://raw.githubusercontent.com/CyberwarriorBalaji/CyberwarriorBalaji/output/github-contribution-grid-snake-dark.svg" width="96%" alt="Contribution Snake" />
 </div>
